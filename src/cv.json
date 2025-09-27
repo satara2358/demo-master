@@ -1,0 +1,311 @@
+{
+  "basics": {
+    "name": "Annthony Asaf Romo Meneses",
+    "label": "iIngeniero informatico",
+    "image": "https://avatars.githubusercontent.com/u/12345678?v=4",
+    "email": "juan.martinez@email.com",
+    "phone": "+34 600123456",
+    "url": "https://juanmartinez.dev",
+    "summary": "Apasionado por la tecnología y el desarrollo de soluciones innovadoras en web y software. Experiencia en proyectos multidisciplinarios y liderazgo técnico.",
+    "location": {
+      "address": "Calle Mayor 123",
+      "postalCode": "28001",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "region": "Madrid"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "juanmartinez",
+        "url": "https://linkedin.com/in/juanmartinez"
+      },
+      {
+        "network": "GitHub",
+        "username": "juanmartinezdev",
+        "url": "https://github.com/juanmartinezdev"
+      }
+    ]
+  },
+  "work": [
+    {
+        "name": "Centro de Alto Rendimiento en Deportes de Combate",
+    "position": "Ingeniero Informático",
+    "url": "https://proyecto-combate.com",
+    "startDate": "2024-01-01",
+    "endDate": null,
+    "summary": "Desarrollo de la arquitectura tecnológica para un centro de alto rendimiento enfocado en hapkido y otras artes marciales.",
+    "highlights": [
+      "Diseño de base de datos para la gestión de deportistas, entrenadores y competiciones",
+      "Implementación de un sistema de PQRSF para atención a usuarios",
+      "Automatización de reportes y métricas de entrenamiento"
+    ]
+  },
+  {
+    "name": "Robot Humanoide Modular",
+    "position": "Ingeniero Informático",
+    "url": "https://technova.com",
+    "startDate": "2023-02-01",
+    "endDate": "2023-11-01",
+    "summary": "Desarrollo de un robot humanoide modular con capacidad de interacción básica y respuesta a estímulos.",
+    "highlights": [
+      "Integración de sensores y microcontroladores",
+      "Implementación de control por microservicios para modularidad",
+      "Optimización del rendimiento y consumo energético"
+    ]
+  },
+  {
+    "name": "Sistema de Detección de Emociones",
+    "position": "Desarrollador de IA",
+    "url": "https://github.com/anthonnyromo",
+    "startDate": "2022-06-01",
+    "endDate": "2023-01-01",
+    "summary": "Proyecto de visión por computadora para detectar emociones en tiempo real mediante análisis facial.",
+    "highlights": [
+      "Uso de redes neuronales convolucionales (CNN) para clasificación de emociones",
+      "Entrenamiento de modelos con datasets etiquetados",
+      "Implementación de inferencia en tiempo real con cámara web"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Code4Good",
+      "position": "Mentor",
+      "url": "https://code4good.org/",
+      "startDate": "2020-01-01",
+      "endDate": "2021-12-01",
+      "summary": "Mentoría a jóvenes desarrolladores en proyectos sociales.",
+      "highlights": [
+        "Organización de talleres"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Politécnica de Madrid",
+      "url": "https://www.upm.es/",
+      "area": "Ingeniería Informática",
+      "studyType": "Grado",
+      "startDate": "2010-09-01",
+      "endDate": "2014-06-01",
+      "score": "8.5",
+      "courses": [
+        "Programación Avanzada",
+        "Bases de Datos"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Premio al Mejor Proyecto Web",
+      "date": "2021-11-01",
+      "awarder": "TechNova",
+      "summary": "Reconocimiento por el desarrollo de una plataforma innovadora."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificado en JavaScript Moderno",
+      "date": "2022-05-15",
+      "issuer": "OpenWebinars",
+      "url": "https://openwebinars.net/certificado-js"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Desarrollo Web con React",
+      "publisher": "TechBlog",
+      "releaseDate": "2022-03-01",
+      "url": "https://techblog.com/react-web",
+      "summary": "Guía práctica para crear aplicaciones web con React."
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Diseño Responsive"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "level": "Avanzado",
+      "keywords": [
+        "Backend",
+        "JavaScript",
+        "Servidor"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Intermedio",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "React Framework",
+        "SSR",
+        "Static Generation"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "level": "Intermedio",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones",
+        "Colaboración",
+        "Código Fuente"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones",
+        "Colaboración",
+        "Código Fuente",
+        "Git"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Carlos Gómez",
+      "reference": "Carlos fue mi supervisor en TechNova y puede dar referencias sobre mi trabajo y desempeño profesional."
+    }
+  ],
+  "projects": [
+    {
+      "name": "codes",
+      "isActive": true,
+      "description": "Historia interactiva con retos de programación para viajar a Marte",
+      "highlights": [
+        "Elige tu propia aventura",
+        "En desarrollo"
+      ],
+      "url": "https://codes.dev"
+    },
+    {
+      "name": "programacion",
+      "isActive": true,
+      "description": "Retos de programación para todos los niveles",
+      "highlights": [
+        "Más de un millón de visitas",
+        "Multidioma",
+        "JavaScript & TypeScript"
+      ],
+      "url": "https://programacion.dev"
+    },
+    {
+      "name": "proyectosdesarrollo",
+      "isActive": true,
+      "description": "Juego interactivo de programación con retos y secretos",
+      "highlights": [
+        "+2000 usuarios activos",
+        "Retos para cualquier lenguaje"
+      ],
+      "url": "https://proyectosdesarrollo.dev"
+    },
+    {
+      "name": "codi.link",
+      "isActive": true,
+      "description": "Playground de código HTML, CSS y JavaScript para compartir",
+      "highlights": [
+        "100k visitas al mes",
+        "Desarrollado por la comunidad"
+      ],
+      "url": "https://codi.link",
+      "github": "https://github.com/codi-link"
+    },
+    {
+      "name": "Pruebas Técnicas",
+      "isActive": true,
+      "description": "Lista de pruebas técnicas de empresas para practicar programación",
+      "highlights": [
+        "100% gratuito",
+        "+500 pruebas disponibles"
+      ],
+      "url": "https://pruebastecnicas.com",
+      "github": "https://github.com/pruebastecnicas"
+    },
+    {
+      "name": "ponencia",
+      "description": "Conferencia de programación en streaming para la comunidad hispanohablante con charlas top",
+      "highlights": [
+        "+15k tickets repartidos",
+        "+50k espectadores en directo"
+      ],
+      "url": "https://paginaweb.com"
+    }
+  ]
+}

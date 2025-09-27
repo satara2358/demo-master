@@ -1,0 +1,72 @@
+<header class="navbar">
+  <div class="logo">Diseñando lo inexplorado</div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="glitch-title">Mi portafolio</h1>
+    <div class="neon-divider"></div>
+  </div>
+</section>
+
+<style>
+  /* NAVBAR */
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1200px;
+    padding: 0.6rem 1rem;
+    display: flex;
+    justify-content: center; /* Solo centramos el logo */
+    align-items: center;
+    background: rgba(255, 72, 0, 0.438);
+    border: 1px solid var(--neon-blue);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    z-index: 1000;
+    box-shadow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-purple);
+  }
+
+  .logo {
+    font-family: "JollyLodger", cursive;
+    font-size: 1.6rem;
+    color: var(--neon-pink);
+    text-shadow: 0 0 8px var(--neon-pink), 0 0 15px var(--neon-blue);
+  }
+
+  /* HERO */
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 15vh;
+    text-align: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 4rem;
+  }
+
+  .glitch-title {
+    font-size: 2.2rem;
+    color: var(--neon-pink);
+    text-transform: uppercase;
+    text-shadow: 0 0 6px var(--neon-pink), 0 0 15px var(--neon-blue), 0 0 25px var(--neon-purple);
+    animation: glowPulse 2.5s infinite alternate;
+  }
+
+  @keyframes glowPulse {
+    from { text-shadow: 0 0 4px var(--neon-pink), 0 0 10px var(--neon-blue); }
+    to { text-shadow: 0 0 12px var(--neon-pink), 0 0 25px var(--neon-blue), 0 0 35px var(--neon-purple); }
+  }
+
+  .neon-divider {
+    width: 50%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--neon-blue), var(--neon-pink), transparent);
+    box-shadow: 0 0 8px var(--neon-blue), 0 0 15px var(--neon-pink);
+    border-radius: 2px;
+  }
+</style>

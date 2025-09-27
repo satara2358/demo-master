@@ -1,0 +1,118 @@
+---
+// Importamos el logo en SVG
+import Logosvg from "../icons/Logo.svg";
+---
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- IZQUIERDA -->
+    <div class="footer-left">
+      <Logosvg class="logo" />
+      <div>
+        <p class="footer-title">
+          Made with Astro         
+        </p>
+        <span class="footer-subtitle">
+          Asafromo9@gmail.com - contacto          
+        </span>
+      </div>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="footer-right">
+      <h5>
+        Una iniciativa de 
+      </h5>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    width: 100%;
+    padding: 2rem 1rem;
+    border-top: 2px solid var(--neon-blue);
+    background: rgba(202, 1, 1, 0.507);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 -4px 12px rgba(255, 0, 0, 0.452);
+  }
+
+  .footer-container {
+    max-width: 1392px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  /* IZQUIERDA */
+  .footer-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .logo {
+    width: 70px;
+    height: 70px;
+    filter: drop-shadow(0 0 8px var(--neon-pink));
+  }
+
+  .footer-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--neon-pink);
+    text-shadow: 0 0 6px var(--neon-blue);
+  }
+
+  .footer-badge {
+    background: var(--neon-blue);
+    color: rgb(255, 238, 4);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    text-shadow: none;
+  }
+
+  .footer-subtitle {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 300;
+    color: rgb(255, 238, 0);
+  }
+
+  .footer-subtitle a {
+    color: var(--neon-blue);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-subtitle a:hover {
+    color: var(--neon-pink);
+  }
+
+  /* DERECHA */
+  .footer-right h5 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--neon-purple);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-shadow: 0 0 6px var(--neon-blue);
+  }
+
+  .footer-right img {
+    height: 40px;
+    filter: drop-shadow(0 0 6px var(--neon-pink));
+  }
+</style>

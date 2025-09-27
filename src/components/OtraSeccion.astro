@@ -1,0 +1,115 @@
+---
+import { work } from "../cv.json";
+---
+
+<section class="work-section">
+  <h2 class="section-title">Proyectos</h2>
+
+  <div class="work-grid">
+    {
+      work.map(({ name, startDate, endDate, position, summary, highlights }) => {
+        const startYear = new Date(startDate).getFullYear();
+        const endYear = endDate !== null ? new Date(endDate).getFullYear() : "Actual";
+        const years = `${startYear} - ${endYear}`;
+
+        return (
+          <article class="work-card">
+            <header>
+              <h3 class="company">{name}</h3>
+              <h4 class="role">{position}</h4>
+              <time class="years">{years}</time>
+            </header>
+            <p class="summary">{summary}</p>
+            <ul class="highlights">
+              {highlights.map((h) => <li>{h}</li>)}
+            </ul>
+          </article>
+        );
+      })
+    }
+  </div>
+</section>
+
+<style>
+  .work-section {
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+    color: var(--neon-blue);
+    text-shadow: 0 0 8px var(--neon-blue), 0 0 20px var(--neon-pink);
+  }
+
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .work-card {
+    background: rgba(15, 15, 30, 0.8);
+    border: 2px solid var(--neon-purple);
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: rgba(4, 247, 255, 0.904);
+    text-align: left;
+    box-shadow: 0 0 15px var(--neon-purple), 0 0 30px var(--neon-blue);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .work-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px var(--neon-pink), 0 0 40px var(--neon-blue);
+  }
+
+  .company {
+    font-size: 1.5rem;
+    color: var(--neon-pink);
+    margin: 0;
+  }
+
+  .role {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--neon-blue);
+    margin: 0.3rem 0;
+  }
+
+  .years {
+    font-size: 1rem;
+    color: var(--neon-purple);
+    opacity: 0.8;
+  }
+
+  .summary {
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #ffffff;
+  }
+
+  .highlights {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .highlights li {
+    font-size: 0.9rem;
+    padding-left: 1rem;
+    position: relative;
+    margin-bottom: 0.5rem;
+    color: var(--neon-blue);
+  }
+
+  .highlights li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--neon-pink);
+    text-shadow: 0 0 5px var(--neon-pink);
+  }
+</style>
